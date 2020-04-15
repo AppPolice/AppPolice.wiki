@@ -1,1 +1,1 @@
-See #23 and let us know how you get on!
+See [#23](https://github.com/AppPolice/AppPolice/issues/23) and let us know how you get on!
