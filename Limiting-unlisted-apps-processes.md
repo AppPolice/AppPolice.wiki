@@ -1,5 +1,7 @@
 You can do this, though not through the GUI.
 
+For example to limit the `WindowServer` process.
+
 1. Open `~/Library/Preferences/com.definemac.AppPolice.plist` (use Xcode or PlistEdit Pro)
 2. Add a new child under `APApplicationLimits`
 3. Name it `WindowServer` and give it a priority (eg. 1 = 100%)
